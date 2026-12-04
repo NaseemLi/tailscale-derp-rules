@@ -1,6 +1,6 @@
 # Tailscale DERP 规则集
 # 数据源: https://controlplane.tailscale.com/derpmap/default
-# 更新时间 (UTC): 2026-12-03T20:47:58Z
+# 更新时间 (UTC): 2026-12-04T10:28:53Z
 # 由 scripts/generate.py 自动生成，请勿手动编辑
 payload:
   - IP-CIDR,102.67.165.185/32,no-resolve
